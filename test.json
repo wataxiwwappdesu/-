@@ -1,0 +1,257 @@
+[
+  {
+    "id": "000",
+    "name": "resistor",
+    "functions": {
+      "point": [
+        {
+          "factor": [
+            -20,
+            0
+          ]
+        },
+        {
+          "factor": [
+            20,
+            0
+          ]
+        }
+      ],
+      "rectangle": [
+        {
+          "pen": {
+            "color": "BLACK"
+          },
+          "factor": [
+            -18,
+            -10,
+            18,
+            10
+          ]
+        }
+      ],
+      "text": [
+        {
+          "content": "R",
+          "color": "RED",
+          "factor": [
+            0,
+            20
+          ]
+        }
+      ]
+    },
+    "connectpoints": [ -20, 0, -20, 0 , 20, 0],
+    "boundingBox": [ -18, -10, 18, 10 ]
+  },
+  {
+    "id": "001",
+    "name": "andgate",
+    "functions": {
+      "line": [
+        {
+          "pen": {
+            "color": "BLACK"
+          },
+          "factor": [
+            -18,
+            18,
+            0,
+            18
+          ]
+        },
+        {
+          "pen": {
+            "color": "BLACK"
+          },
+          "factor": [
+            -18,
+            18,
+            -18,
+            -18
+          ]
+        },
+        {
+          "pen": {
+            "color": "BLACK"
+          },
+          "factor": [
+            -18,
+            -18,
+            0,
+            -18
+          ]
+        }
+      ],
+      "arc": [
+        {
+          "pen": {
+            "color": "BLACK"
+          },
+          "factor": [
+            0,
+            0,
+            18,
+            1
+          ]
+        }
+      ],
+      "point": [
+        {
+          "factor": [
+            -20,
+            10
+          ]
+        },
+        {
+          "factor": [
+            -20,
+            -10
+          ]
+        },
+        {
+          "factor": [
+            20,
+            0
+          ]
+        }
+      ]
+    },
+    "connectpoints": [ -20, -10, -20, 10, 20, 0 ],
+    "boundingBox": [ -18, -18, 18, 18 ]
+  },
+  {
+    "id": "002",
+    "name": "notgate",
+    "functions": {
+      "point": [
+        {
+          "factor": [
+            -10,
+            0
+          ]
+        },
+        {
+          "factor": [
+            20,
+            0
+          ]
+        }
+      ],
+      "triangle": [
+        {
+          "pen": {
+            "color": "BLACK"
+          },
+          "factor": [
+            -8,
+            10,
+            -8,
+            -10,
+            10,
+            0
+          ]
+        }
+      ],
+      "circle": [
+        {
+          "pen": {
+            "color": "BLACK"
+          },
+          "factor": [
+            14,
+            0,
+            4
+          ]
+        }
+      ]
+    },
+    "connectpoints": [ -10, 0, -10, 0, 20, 0 ],
+    "boundingBox": [ -8, -10, 18, 10 ]
+  },
+  {
+    "id": "003",
+    "name": "orgate",
+    "functions": {
+      "line": [
+        {
+          "pen": {
+            "color": "BLUE"
+          },
+          "factor": [
+            -20,
+            10,
+            -15,
+            10
+          ]
+        },
+        {
+          "pen": {
+            "color": "BLUE"
+          },
+          "factor": [
+            -20,
+            -10,
+            -15,
+            -10
+          ]
+        }
+      ],
+      "curve": [
+        {
+          "pen": {
+            "color": "BLACK"
+          },
+          "factor": [
+            -20,
+            20,
+            30,
+            20,
+            30,
+            -20,
+            -20,
+            -20
+          ]
+        },
+        {
+          "pen": {
+            "color": "BLACK"
+          },
+          "factor": [
+            -20,
+            20,
+            -10,
+            20,
+            -10,
+            -20,
+            -20,
+            -20
+          ]
+        }
+      ],
+      "point": [
+        {
+          "factor": [
+            -20,
+            10
+          ]
+        },
+        {
+          "factor": [
+            -20,
+            -10
+          ]
+        },
+        {
+          "factor": [
+            20,
+            0
+          ]
+        }
+      ]
+    },
+    "connectpoints": [ -20, 10, -20, -10, 20, 0 ],
+    "boundingBox": [ -15, -30, 20, 30 ]
+  }
+
+]
